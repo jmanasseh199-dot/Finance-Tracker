@@ -21,4 +21,3 @@ https://joel-finance-tracker.netlify.app/
 - Charts & analytics
 - User authentication
 ## 📸 Preview
-![App Screenshot](preview.png)
