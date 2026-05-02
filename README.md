@@ -20,3 +20,5 @@ https://joel-finance-tracker.netlify.app/
 - Data persistence (localStorage)
 - Charts & analytics
 - User authentication
+## 📸 Preview
+![App Screenshot](preview.png)
